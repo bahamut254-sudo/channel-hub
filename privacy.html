@@ -12,9 +12,9 @@
 <body>
 <nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
 <h1>Privacy Policy</h1>
-<p>Last updated: 11 December 2026.</p>
+<p>Last updated: 12 December 2026.</p>
 <p>Channel Hub is a personal tool used by a single person (the "owner") on their own computer, for their own YouTube
-channels, Instagram professional accounts and Facebook Pages. It has no other users.</p>
+channels, Instagram professional accounts, Facebook Pages and TikTok accounts. It has no other users.</p>
 <h2>Data the tool accesses</h2>
 <ul>
   <li><b>Google (YouTube Data API, YouTube Analytics API)</b>: with the owner's consent and read-only scopes
@@ -25,22 +25,36 @@ channels, Instagram professional accounts and Facebook Pages. It has no other us
   <li><b>Meta (Facebook Pages API, Instagram Graph API)</b>: with the owner's consent, the list of the owner's own Pages
     and the Instagram professional account linked to each Page, and the identifiers and links of the posts the tool
     creates on them.</li>
-  <li><b>TikTok</b>: not used at this time.</li>
+  <li><b>TikTok, through Zernio</b>: the owner connects their own TikTok accounts to Zernio
+    (<a href="https://zernio.com">zernio.com</a>, Zernio Software SL, Spain), a posting service that publishes to
+    TikTok through TikTok's official API. To post a video, the tool sends Zernio the video file and its caption, and
+    Zernio sends them to TikTok. The tool reads from Zernio the owner's connected TikTok accounts, the posting options
+    TikTok gives them, and the status and link of each post it creates.</li>
 </ul>
+<h2>What passes through Zernio</h2>
+<p>Only the video being posted and its caption (taken from the video's public YouTube title and description). The
+owner's Zernio workspace is set to Zernio's "zero content retention": each uploaded file is used once, for one post,
+and then deleted (or deleted after one day if unused), and the caption is kept only until the post is published.
+While a post is being made, the file is reachable at a long, unguessable address on Zernio's storage. Zernio keeps the
+identifiers and status of each post. Zernio's own privacy policy applies to what it processes:
+<a href="https://zernio.com/privacy-policy">zernio.com/privacy-policy</a>.</p>
 <h2>Where the data is kept</h2>
-<p>Everything stays on the owner's computer: a local database, local files and the access tokens, which are stored in
-a local folder that is never shared or published. Nothing is sent to any server other than the platforms' own APIs
-listed above, and only to read the owner's data or to publish the owner's own videos on the owner's own accounts.</p>
+<p>Everything else stays on the owner's computer: a local database, local files and the access keys and tokens,
+which are stored in a local folder that is never shared or published. Nothing is sent to any server other than the
+platforms' own APIs listed above and Zernio, and only to read the owner's data or to publish the owner's own videos
+on the owner's own accounts.</p>
 <h2>Sharing</h2>
-<p>The data is never sold, shared, transferred or used for advertising. The tool has no analytics, no cookies and no
-third-party services.</p>
+<p>The data is never sold, shared or used for advertising. The tool has no analytics and no cookies. Its only
+third-party service is Zernio, used only to post the owner's own videos to the owner's own TikTok accounts.</p>
 <h2>Retention and deletion</h2>
 <p>The data is kept as long as the owner uses the tool. The owner can delete all of it at any time by deleting the
 tool's folder, and can revoke the tool's access at any time: Google at
 <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>, Facebook and Instagram in
-Settings &gt; Apps and Websites (Business Integrations). Revoking access stops every request immediately. Posts already
-published on Instagram or Facebook stay there until the owner deletes them on the platform; the tool never deletes
-or edits a post.</p>
+Settings &gt; Apps and Websites (Business Integrations), Zernio by disconnecting the TikTok account in Zernio or by
+deleting the Zernio account (Zernio dashboard, Settings, Delete account), and TikTok by removing Zernio from the apps
+allowed in the TikTok account's settings. Revoking access stops every request immediately. Posts already published on
+Instagram, Facebook or TikTok stay there until the owner deletes them on the platform; the tool never deletes or edits
+a post.</p>
 <h2 id="data-deletion-request">Data deletion request</h2>
 <p>As the tool holds data about its owner only, a deletion request means deleting the tool's local folder and revoking
 access as described above. For any question, write to <a href="mailto:femto101010@outlook.fr">femto101010@outlook.fr</a>; the request
